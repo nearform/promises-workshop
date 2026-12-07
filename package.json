@@ -34,7 +34,7 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@babel/core": "^8.1.4",
+    "@babel/core": "^8.1.5",
     "@babel/eslint-parser": "^8.1.2",
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
