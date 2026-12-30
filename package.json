@@ -47,7 +47,7 @@
     "eslint-plugin-promise": "^7.2.1",
     "globals": "^17.15.1",
     "got": "^16.3.2",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "p-map": "^7.1.2",
     "piscina": "^5.4.0"
   },
